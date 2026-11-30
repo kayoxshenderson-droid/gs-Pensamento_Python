@@ -178,3 +178,7 @@ O vídeo deve apresentar a proposta, a base JSON, as classes, o sistema de busca
 ---
 
 *Projeto acadêmico da FIAP — Global Solution 2026.2. Protótipo educacional que não substitui os canais oficiais de atendimento público.*
+
+## Licença
+
+Este projeto está licenciado sob a [Licença MIT](LICENSE).
